@@ -8,7 +8,7 @@ KonBase is built on a modern web application architecture that combines React fo
 
 ```
 ┌────────────────────┐      ┌───────────────────┐
-│ React Application  │◄────►│ Supabase Backend  │
+│  Vite Application  │◄────►│ Supabase Backend  │
 │                    │      │                   │
 │ - Components       │      │ - PostgreSQL DB   │
 │ - State Management │      │ - Authentication  │
